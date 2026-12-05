@@ -19,10 +19,11 @@ This project is organized as a multi-module build with the following structure:
 │   ├── jeka.properties        <- Configuration specific to core module
 │   └── jeka.project.deps       <- Dependencies specific to core module   
 ├── plugins   
-│   ├── jeka.properties        <- Configuration shared with all plugins
-│   ├── jeka.project.deps       <- Dependency versions shared with all plugins           
+│   ├── jeka.properties        <- Configuration shared with all plugins (empty here)
+│   ├── jeka.project.deps       <- Dependency versions shared with all plugins (empty here)
 │   ├── bar                      
-│   │   ├── src             
+│   │   ├── src                <- Sources and resources (simple layout)
+│   │   ├── test
 │   │   ├── jeka.properties    <- Configuration specific to bar plugin
 │   │   └── jeka.project.deps   <- Dependencies specific to bar plugin
 │   │   
@@ -30,7 +31,6 @@ This project is organized as a multi-module build with the following structure:
 │       ├── src
 │       ├── jeka.properties
 │       └── jeka.project.deps
-│       └── resources 
 ├── jeka-src             
 │   └── ParentCustom.java      <- Programmatic configuration to apply to all modules      
 ├── jeka.properties            <- Configuration for multi-modules
@@ -105,7 +105,7 @@ For example, the contents of *./plugins/foo/jeka.project.deps* might look like t
 [compile]
 ../../core
 ../bar
-com.fasterxml.jackson.core:jackson-core:2.23.0
+tools.jackson.core:jackson-core:3.3.0
 ```
 
 ## Build all Modules

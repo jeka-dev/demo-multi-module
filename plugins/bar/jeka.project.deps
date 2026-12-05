@@ -1,4 +1,4 @@
-# Syntax : https://jeka-dev.github.io/jeka/reference/api-project/#dependencies_txt
+# Syntax : https://jeka-dev.github.io/jeka/tutorials/build-projects/#dependency-management
 [compile]
 ../../core
 
