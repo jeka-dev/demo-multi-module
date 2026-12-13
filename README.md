@@ -124,5 +124,5 @@ jeka build -cb=plugins/foo
 
 ## Links
 
-- [Multi-module projects](https://jeka-dev.github.io/jeka/reference/multi-modules/)
+- [Multi-module builds](https://jeka-dev.github.io/jeka/how-to/multi-module/)
 - [Properties](https://jeka-dev.github.io/jeka/reference/properties/)
