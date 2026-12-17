@@ -2,7 +2,7 @@
 [compile]
 ../../core
 ../bar
-tools.jackson.core:jackson-core:3.3.0
+tools.jackson.core:jackson-core:3.3.1
 
 [compile-only]
 

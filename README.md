@@ -105,7 +105,7 @@ For example, the contents of *./plugins/foo/jeka.project.deps* might look like t
 [compile]
 ../../core
 ../bar
-tools.jackson.core:jackson-core:3.3.0
+tools.jackson.core:jackson-core:3.3.1
 ```
 
 ## Build all Modules
